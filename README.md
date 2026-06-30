@@ -16,8 +16,8 @@
 
 ```bash
 # 克隆仓库
-git clone <repo-url>
-cd obsidian-daily-log
+git clone https://github.com/vino3k/Obsidian_daily_skill
+cd Obsidian_daily_skill
 
 # 运行部署脚本
 node deploy.js
@@ -27,7 +27,7 @@ node deploy.js
 
 ```bash
 # 通过 Git 仓库安装
-openclaw skills install <repo-url>
+openclaw skills install https://github.com/vino3k/Obsidian_daily_skill
 ```
 
 ## 配置
@@ -73,7 +73,7 @@ openclaw skills install <repo-url>
 ## 项目结构
 
 ```
-obsidian-daily-log/
+Obsidian_daily_skill/
 ├── src/
 │   ├── core/              # 核心逻辑（跨平台共享）
 │   │   ├── personality.md # 人设定义
@@ -117,7 +117,7 @@ node deploy.js
 
 ## 版本
 
-当前版本：1.0.1
+当前版本：1.0.2
 
 ## 许可证
 
